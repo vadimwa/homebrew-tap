@@ -7,7 +7,7 @@ cask "roxy-plus-plus" do
   desc "Notepad++-style text editor"
   homepage "https://github.com/vadimwa/roxy-plus-plus"
 
-  depends_on macos: ">= :ventura"
+  depends_on macos: :ventura
 
   app "roxy++.app"
 
