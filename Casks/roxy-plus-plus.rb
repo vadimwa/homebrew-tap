@@ -1,6 +1,6 @@
 cask "roxy-plus-plus" do
-  version "1.4"
-  sha256 "1a47ff53d9c2021bf71d724c04ecc12b323f22d72306ee454515cececa319efe"
+  version "1.5"
+  sha256 "ed72c852b91605e3bf9034617ef3589c2a482d843fa4091905ba5336a666cba2"
 
   url "https://github.com/vadimwa/roxy-plus-plus/releases/download/v#{version}/roxy-plus-plus-#{version}.dmg"
   name "roxy++"
